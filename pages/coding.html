@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Basics - Tech Learn</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Coding Basics</h1>
+    </header>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="safety.html">Internet Safety</a>
+        <a href="basics.html">Computer Basics</a>
+    </nav>
+    <main>
+        <h2>What is Coding?</h2>
+        <p>Coding is writing instructions for computers. It's like telling a story to a machine!</p>
+        <h3>Simple Code Example</h3>
+        <p>In JavaScript, you can make a computer say hello:</p>
+        <code>console.log("Hello, World!");</code>
+        <p>This tells the computer to print "Hello, World!" in the console.</p>
+        <h3>Try It!</h3>
+        <button id="codeBtn">Run Code</button>
+        <p id="output"></p>
+    </main>
+    <script src="../script.js"></script>
+    <script>
+        document.getElementById('codeBtn').addEventListener('click', function() {
+            document.getElementById('output').textContent = "Hello, World!";
+        });
+    </script>
+</body>
+</html>

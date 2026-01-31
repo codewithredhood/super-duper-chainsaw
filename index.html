@@ -30,6 +30,34 @@
             <button id="factBtn">Click for a Fun Fact!</button>
             <p id="fact"></p>
         </section>
+        <section id="games">
+            <h2>Games</h2>
+            <p>Choose a game based on your age group!</p>
+            <button id="game7">Game for Ages 7-10</button>
+            <button id="game11">Game for Ages 11-13</button>
+            <button id="game14">Game for Ages 14-16</button>
+            <div id="gameArea7" style="display:none;">
+                <h3>Tech Click Game</h3>
+                <p>Click on the computer icon! 🖥️</p>
+                <span id="comp" style="font-size: 4em; cursor:pointer;">🖥️</span>
+                <span id="phone" style="font-size: 4em; cursor:pointer;">📱</span>
+                <p id="result7"></p>
+            </div>
+            <div id="gameArea11" style="display:none;">
+                <h3>Tech Quiz</h3>
+                <p>What does CPU stand for?</p>
+                <button onclick="checkAnswer('Central Processing Unit')">Central Processing Unit</button>
+                <button onclick="checkAnswer('Computer Power Unit')">Computer Power Unit</button>
+                <p id="result11"></p>
+            </div>
+            <div id="gameArea14" style="display:none;">
+                <h3>Simple Code Challenge</h3>
+                <p>Write a line of code to print 'Hello Tech!' (e.g., console.log('Hello Tech!'))</p>
+                <input id="codeInput" type="text" placeholder="Enter code here">
+                <button id="runCode">Run Code</button>
+                <p id="result14"></p>
+            </div>
+        </section>
     </main>
     <script src="script.js"></script>
 </body>

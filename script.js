@@ -33,3 +33,53 @@ document.getElementById('factBtn').addEventListener('click', function() {
     const randomFact = ageFacts[Math.floor(Math.random() * ageFacts.length)];
     document.getElementById('fact').textContent = randomFact;
 });
+
+// Game logic
+function hideAllGames() {
+    document.getElementById('gameArea7').style.display = 'none';
+    document.getElementById('gameArea11').style.display = 'none';
+    document.getElementById('gameArea14').style.display = 'none';
+}
+
+document.getElementById('game7').addEventListener('click', function() {
+    hideAllGames();
+    document.getElementById('gameArea7').style.display = 'block';
+});
+
+document.getElementById('game11').addEventListener('click', function() {
+    hideAllGames();
+    document.getElementById('gameArea11').style.display = 'block';
+});
+
+document.getElementById('game14').addEventListener('click', function() {
+    hideAllGames();
+    document.getElementById('gameArea14').style.display = 'block';
+});
+
+// Game 7: Click on computer
+document.getElementById('comp').addEventListener('click', function() {
+    document.getElementById('result7').textContent = 'Correct! You clicked the computer! 🎉';
+});
+
+document.getElementById('phone').addEventListener('click', function() {
+    document.getElementById('result7').textContent = 'Oops! That\'s a phone. Try the computer! 🖥️';
+});
+
+// Game 11: Quiz
+function checkAnswer(answer) {
+    if (answer === 'Central Processing Unit') {
+        document.getElementById('result11').textContent = 'Correct! CPU is the brain of the computer. 🧠';
+    } else {
+        document.getElementById('result11').textContent = 'Wrong! Try again. 🤔';
+    }
+}
+
+// Game 14: Code challenge
+document.getElementById('runCode').addEventListener('click', function() {
+    const code = document.getElementById('codeInput').value.trim();
+    if (code.includes("console.log('Hello Tech!')") || code.includes('console.log("Hello Tech!")')) {
+        document.getElementById('result14').textContent = 'Great! Your code works. Hello Tech! 👋';
+    } else {
+        document.getElementById('result14').textContent = 'Not quite right. Try: console.log(\'Hello Tech!\'); 💻';
+    }
+});

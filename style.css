@@ -1,32 +1,36 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f8ff;
-    color: #333;
+    background-color: #ffffff;
+    color: #000000;
     margin: 0;
     padding: 0;
+    line-height: 1.6;
 }
 
 header {
-    background-color: #4CAF50;
-    color: white;
+    background-color: #f4f4f4;
+    color: #000000;
     text-align: center;
     padding: 1em;
+    border-bottom: 1px solid #ddd;
 }
 
 nav {
-    background-color: #333;
+    background-color: #f9f9f9;
     padding: 0.5em;
     text-align: center;
+    border-bottom: 1px solid #ddd;
 }
 
 nav a {
-    color: white;
+    color: #000000;
     margin: 0 1em;
     text-decoration: none;
+    font-weight: bold;
 }
 
 nav a:hover {
-    color: #4CAF50;
+    color: #007bff;
 }
 
 main {
@@ -36,14 +40,26 @@ main {
 }
 
 button {
-    background-color: #4CAF50;
+    background-color: #007bff;
     color: white;
     border: none;
     padding: 0.5em 1em;
     cursor: pointer;
     font-size: 1em;
+    border-radius: 4px;
 }
 
 button:hover {
-    background-color: #45a049;
+    background-color: #0056b3;
+}
+
+select {
+    padding: 0.5em;
+    font-size: 1em;
+    margin: 1em 0;
+}
+
+#fact {
+    margin-top: 1em;
+    font-style: italic;
 }

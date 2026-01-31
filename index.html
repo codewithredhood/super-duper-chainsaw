@@ -32,10 +32,7 @@
         </section>
         <section id="games">
             <h2>Games</h2>
-            <p>Choose a game based on your age group!</p>
-            <button id="game7">Game for Ages 7-10</button>
-            <button id="game11">Game for Ages 11-13</button>
-            <button id="game14">Game for Ages 14-16</button>
+            <p>Select your age group above to see games!</p>
             <div id="gameArea7" style="display:none;">
                 <h3>Game 1: Tech Click</h3>
                 <p>Click on the computer icon! 🖥️</p>
@@ -48,18 +45,28 @@
                 <button id="techYes">Yes</button>
                 <button id="techNo">No</button>
                 <p id="result7b"></p>
+                <h3>Game 3: Choose the Tech</h3>
+                <p>Which one is a computer? Click the correct one!</p>
+                <button id="choice1">🖥️</button>
+                <button id="choice2">📱</button>
+                <button id="choice3">📺</button>
+                <p id="result7c"></p>
             </div>
             <div id="gameArea11" style="display:none;">
-                <h3>Game 1: Tech Quiz - CPU</h3>
-                <p>What does CPU stand for?</p>
-                <button onclick="checkAnswer('Central Processing Unit')">Central Processing Unit</button>
-                <button onclick="checkAnswer('Computer Power Unit')">Computer Power Unit</button>
-                <p id="result11"></p>
-                <h3>Game 2: Tech Quiz - HTML</h3>
-                <p>What does HTML stand for?</p>
-                <button onclick="checkAnswer2('HyperText Markup Language')">HyperText Markup Language</button>
-                <button onclick="checkAnswer2('High Tech Machine Learning')">High Tech Machine Learning</button>
-                <p id="result11b"></p>
+                <h3>Game 1: Tech Adventure</h3>
+                <p>You find a mysterious device. What do you do?</p>
+                <button id="turnOn">Turn it on</button>
+                <button id="leave">Leave it</button>
+                <p id="adventureResult"></p>
+                <h3>Game 2: Tech Matching</h3>
+                <p>Match the tech term to its meaning!</p>
+                <p>Mouse: <button onclick="match('Mouse', 'Points and clicks')">Points and clicks</button> <button onclick="match('Mouse', 'Types letters')">Types letters</button></p>
+                <p id="matchResult"></p>
+                <h3>Game 3: Tech Sort</h3>
+                <p>Sort these into Tech or Not Tech!</p>
+                <p>Phone: <button onclick="sort('Phone', 'Tech')">Tech</button> <button onclick="sort('Phone', 'Not')">Not</button></p>
+                <p>Book: <button onclick="sort('Book', 'Tech')">Tech</button> <button onclick="sort('Book', 'Not')">Not</button></p>
+                <p id="sortResult"></p>
             </div>
             <div id="gameArea14" style="display:none;">
                 <h3>Game 1: Code Challenge - Print</h3>
@@ -72,6 +79,11 @@
                 <input id="codeInput2" type="text" placeholder="Enter code here">
                 <button id="runCode2">Run Code</button>
                 <p id="result14b"></p>
+                <h3>Game 3: Code Challenge - Variable</h3>
+                <p>Write code to create a variable 'tech' with value 'fun' and print it.</p>
+                <input id="codeInput3" type="text" placeholder="Enter code here">
+                <button id="runCode3">Run Code</button>
+                <p id="result14c"></p>
             </div>
         </section>
     </main>

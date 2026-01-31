@@ -65,12 +65,30 @@ document.getElementById('phone').addEventListener('click', function() {
     document.getElementById('result7').textContent = 'Oops! That\'s a phone. Try the computer! 🖥️';
 });
 
+// Game 7b: Tech or Not?
+document.getElementById('techYes').addEventListener('click', function() {
+    document.getElementById('result7b').textContent = 'Yes! A robot is technology. 🤖';
+});
+
+document.getElementById('techNo').addEventListener('click', function() {
+    document.getElementById('result7b').textContent = 'Wrong! A robot is technology. Try again! 🤖';
+});
+
 // Game 11: Quiz
 function checkAnswer(answer) {
     if (answer === 'Central Processing Unit') {
         document.getElementById('result11').textContent = 'Correct! CPU is the brain of the computer. 🧠';
     } else {
         document.getElementById('result11').textContent = 'Wrong! Try again. 🤔';
+    }
+}
+
+// Game 11b: Quiz 2
+function checkAnswer2(answer) {
+    if (answer === 'HyperText Markup Language') {
+        document.getElementById('result11b').textContent = 'Correct! HTML is for web pages. 🌐';
+    } else {
+        document.getElementById('result11b').textContent = 'Wrong! Try again. 🤔';
     }
 }
 
@@ -81,5 +99,15 @@ document.getElementById('runCode').addEventListener('click', function() {
         document.getElementById('result14').textContent = 'Great! Your code works. Hello Tech! 👋';
     } else {
         document.getElementById('result14').textContent = 'Not quite right. Try: console.log(\'Hello Tech!\'); 💻';
+    }
+});
+
+// Game 14b: Code challenge 2
+document.getElementById('runCode2').addEventListener('click', function() {
+    const code = document.getElementById('codeInput2').value.trim();
+    if (code.includes("console.log(2 + 2)") || code.includes("console.log(4)")) {
+        document.getElementById('result14b').textContent = 'Awesome! 2 + 2 = 4. You got it! ➕';
+    } else {
+        document.getElementById('result14b').textContent = 'Not quite. Try: console.log(2 + 2); or console.log(4); 💻';
     }
 });
